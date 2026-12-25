@@ -16,7 +16,7 @@ const intros: Record<string, string> = {
   'kevin-robinson': 'The first certified orthopedic physical therapy specialist in middle Tennessee, who also teaches the next generation of therapists.',
   'rachel-morton': 'Chronic pain, balance and neurological care, delivered with joy and ease of movement in mind.',
   'spence-tomlinson': 'Whole-patient care: the source of your pain, plus sleep, stress, diet and exercise.',
-  'ann-marie-wilson': 'Personal, one-on-one orthopedic care for athletes, performers and everyone in between.',
+  'ann-marie-wilson': 'Personal, hands-on orthopedic care for athletes, performers and everyone in between.',
   'casee-adams': 'Outpatient orthopedics with dry needling and McKenzie training.',
   'craig-parker': 'Orthopedic physical therapy grounded in research on injury risk and human performance.',
   'jackson-boggs': 'A physical therapist and strength coach who helps you reach your best level of function.',

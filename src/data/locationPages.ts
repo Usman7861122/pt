@@ -19,9 +19,19 @@ const brentwoodGallery = [
   '/images/brentwood/brentwood-people-06.webp', '/images/brentwood/brentwood-people-09.webp',
 ];
 const nolensvilleGallery = [
-  '/images/nolensville/nolensville-03.webp', '/images/nolensville/nolensville-06.webp', '/images/nolensville/nolensville-07.webp', '/images/nolensville/nolensville-08.webp',
-  '/images/nolensville/nolensville-09.webp', '/images/nolensville/nolensville-11.webp', '/images/nolensville/nolensville-13.webp', '/images/nolensville/nolensville-14.webp',
-  '/images/nolensville/nolensville-17.webp', '/images/nolensville/nolensville-people-02.webp', '/images/nolensville/nolensville-people-03.webp', '/images/nolensville/nolensville-people-05.webp',
+  '/images/nolensville/nolo-front-wide.webp',
+  '/images/nolensville/nolo-pti-nolo-wall.webp',
+  '/images/nolensville/nolo-gym-floor.webp',
+  '/images/nolensville/nolo-logo-sofa.webp',
+  '/images/nolensville/nolo-lounge.webp',
+  '/images/nolensville/nolo-front-desk.webp',
+  '/images/nolensville/nolo-waiting-area.webp',
+  '/images/nolensville/nolo-coffee-station.webp',
+  '/images/nolensville/nolo-sports-hallway.webp',
+  '/images/nolensville/nolo-treatment-area.webp',
+  '/images/nolensville/nolo-training-space.webp',
+  '/images/nolensville/nolo-reformer.webp',
+  '/images/nolensville/nolo-strength-rack.webp',
 ];
 
 const allClinical = ['josh-colbert', 'kevin-robinson', 'rachel-morton', 'spence-tomlinson', 'ann-marie-wilson', 'casee-adams', 'craig-parker', 'jackson-boggs', 'hunter-boyd', 'nicholas-horne', 'amanda-diveley', 'abigail-king', 'hayley-fuller', 'katherine-rauch'];
@@ -48,13 +58,13 @@ export const locationPages: Record<string, LocationPage> = {
   },
   nashville: {
     hero: '/images/coolsprings/coolsprings-people-13.webp', // TODO: replace with a photo of the Midtown clinic
-    heroAlt: 'A therapist and patient working together in a one-on-one session',
+    heroAlt: 'A therapist and patient working together during a session',
     hours: week([h(18), h(18), h(18), h(18), h(17)]),
     gallery: [], // TODO: no photos of the Midtown clinic yet
     providers: allClinical,
   },
   nolensville: {
-    hero: '/images/nolensville/nolensville-03.webp',
+    hero: '/images/nolensville/nolo-front-wide.webp',
     heroAlt: 'The front of the Performance Therapy Institute clinic in Nolensville, Tennessee',
     hours: week([h(18), h(18), h(18), h(18), h(18)]),
     gallery: nolensvilleGallery,
@@ -65,7 +75,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroAlt: 'A private treatment room with an adjustable therapy table and stool at the Lymphedema & Cancer Care clinic',
     hours: week([h(18), h(18), h(18), h(18), h(17)]), // TODO: placeholder, copied from the old Cool Springs clinic
     // 5 photos: 1 large + 4 small, so the grid fills evenly. The sign on the building reads "NeuroSpine Institute". TODO: confirm with the clinic.
-    gallery: ['/images/lymphedema/lymphedema-exterior.webp', '/images/lymphedema/lymphedema-treatment-room-2.webp', '/images/lymphedema/lymphedema-scale.webp', '/images/lymphedema/lymphedema-entrance.webp', '/images/lymphedema/lymphedema-door.webp'],
+    gallery: ['/images/lymphedema/lymphedema-front.webp', '/images/lymphedema/lymphedema-treatment-room-2.webp', '/images/lymphedema/lymphedema-scale.webp', '/images/lymphedema/lymphedema-entrance.webp', '/images/lymphedema/lymphedema-door.webp'],
     title: 'Lymphedema and', accent: 'cancer care',
     lede: 'Specialized therapy for swelling and recovery after cancer treatment, from certified lymphedema therapists at our Westgate Circle clinic in Brentwood.',
     intro: 'Our Lymphedema & Cancer Care clinic gives you a calm, private space for care that is built around your recovery.',

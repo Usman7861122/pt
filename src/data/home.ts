@@ -1,11 +1,11 @@
 export const heroSlides = [
   { image: '/images/brentwood/brentwood-02.webp', position: '50% 50%', alt: 'The open, bright therapy gym at our Brentwood clinic',
-    eyebrow: 'One-on-one sessions', words: ['Relieve', 'Pain.'],
+    eyebrow: 'Hands-on therapy', words: ['Relieve', 'Pain.'],
     sub: 'A plan built around your goals, not a fixed script.' },
-  { image: '/images/nolensville/nolensville-09.webp', position: '50% 50%', alt: 'The Nolensville clinic treatment area with the Performance Therapy Institute logo on the wall',
+  { image: '/images/nolensville/nolo-pti-nolo-wall.webp', position: '50% 50%', alt: 'Treatment tables under the PTI Nolo sign at our Nolensville clinic',
     eyebrow: 'Since 2014', words: ['Reclaim', 'Your', 'Life.'],
     sub: 'From the first visit to full recovery, we stay with you.' },
-  { image: '/images/coolsprings/coolsprings-people-07.webp', position: '50% 50%', alt: 'A therapist and a patient talking about the plan for recovery',
+  { image: '/images/brentwood/brentwood-people-04.webp', position: '50% 50%', alt: 'A therapist guiding a patient through a leg exercise',
     eyebrow: 'Brentwood · Nashville · Nolensville', words: ['Restore', 'Movement.'],
     sub: 'Hands-on care from licensed therapists who listen first.' },
 ];
@@ -20,7 +20,7 @@ export const stats = [
 export const featuredConditions = [
   { slug: 'back-pain', title: 'Back Pain', image: '/images/services/back-pain/back-pain-hero.webp', alt: 'Therapist treating a patient with back pain',
     text: 'Gentle hands-on care and simple exercises to ease pain and help you stand, sit and lift with ease.' },
-  { slug: 'neck-pain', title: 'Neck Pain', image: '/images/coolsprings/coolsprings-people-07.webp', alt: 'Therapist talking with a patient about neck pain',
+  { slug: 'neck-pain', title: 'Neck Pain', image: '/images/services/neck-pain/neck-pain-therapy.webp', alt: 'Therapist treating a patient with neck pain',
     text: 'Relief for stiff necks and tension headaches, with tips to protect your neck at work and at home.' },
   { slug: 'shoulder-pain', title: 'Shoulder Pain', image: '/images/brentwood/brentwood-people-03.webp', alt: 'Therapist supporting a patient during shoulder rehab',
     text: 'Rebuild strength and reach after an injury, a tear or surgery, one safe step at a time.' },
@@ -61,11 +61,11 @@ export const team = [
 export const gallery = [
   { src: '/images/brentwood/brentwood-02.webp', alt: 'The bright, open therapy floor at our Brentwood clinic', place: 'Brentwood', caption: 'An open floor made for movement', big: true },
   { src: '/images/brentwood/brentwood-people-05.webp', alt: 'A therapist helping a patient walk with support', place: 'Brentwood', caption: 'Safe, supported steps' },
-  { src: '/images/nolensville/nolensville-14.webp', alt: 'Performance Therapy Institute logo wall in Nolensville', place: 'Nolensville', caption: 'Welcome to Nolensville' },
-  { src: '/images/nolensville/nolensville-07.webp', alt: 'The Nolensville clinic floor with treatment tables and equipment', place: 'Nolensville', caption: 'Room to heal and grow', big: true, right: true },
+  { src: '/images/nolensville/nolo-logo-sofa.webp', alt: 'Performance Therapy Institute logo wall in Nolensville', place: 'Nolensville', caption: 'Welcome to Nolensville' },
+  { src: '/images/nolensville/nolo-gym-floor.webp', alt: 'The Nolensville clinic floor with treatment tables and equipment', place: 'Nolensville', caption: 'Room to heal and grow', big: true, right: true },
   { src: '/images/brentwood/brentwood-23.webp', alt: 'Front of the Brentwood clinic', place: 'Brentwood', caption: 'Our Brentwood clinic' },
   { src: '/images/brentwood/brentwood-people-16.webp', alt: 'Two therapists talking beside exercise equipment', place: 'Brentwood', caption: 'Teamwork in every visit' },
-  { src: '/images/nolensville/nolensville-13.webp', alt: 'Treatment tables at the Nolensville clinic', place: 'Nolensville', caption: 'Private treatment spaces' },
+  { src: '/images/nolensville/nolo-training-space.webp', alt: 'Training equipment at the Nolensville clinic', place: 'Nolensville', caption: 'Space to get stronger' },
 ];
 
 export const insurance = [
@@ -82,9 +82,9 @@ export const insurance = [
 export const locations = [
   { id: 'brentwood', name: 'Brentwood', address: '1646 Westgate Circle, Suite 106', city: 'Brentwood, TN 37027', phone: '615-465-6810', fax: '615-465-6817', image: '/images/brentwood/brentwood-23.webp', hours: 'Mon & Thu 7 AM – 7 PM · Tue 7 AM – 6 PM · Wed & Fri 7 AM – 5 PM' },
   // The Cool Springs clinic (Suite 175) closed. Suite 125 is a new lymphedema and cancer care location. TODO: confirm its phone, fax and hours (using the Brentwood main line for now) and add a photo.
-  { id: 'lymphedema', name: 'Lymphedema & Cancer Care', address: '1624 Westgate Circle, Suite 125', city: 'Brentwood, TN 37027', phone: '615-465-6810', fax: '615-465-6817', image: '/images/coolsprings/coolsprings-25.webp', hours: 'Mon – Thu 7 AM – 6 PM · Fri 7 AM – 5 PM' },
+  { id: 'lymphedema', name: 'Lymphedema & Cancer Care', address: '1624 Westgate Circle, Suite 125', city: 'Brentwood, TN 37027', phone: '615-465-6810', fax: '615-465-6817', image: '/images/lymphedema/lymphedema-front.webp', hours: 'Mon – Thu 7 AM – 6 PM · Fri 7 AM – 5 PM' },
   { id: 'nashville', name: 'Midtown Nashville', address: '1912 Charlotte Ave.', city: 'Nashville, TN 37203', phone: '615-285-4088', fax: '615-375-9092', image: '/images/brentwood/brentwood-12.webp', hours: 'Mon – Thu 7 AM – 6 PM · Fri 7 AM – 5 PM' },
-  { id: 'nolensville', name: 'Nolensville', address: '7227 Haley Industrial Drive, Suite 1200', city: 'Nolensville, TN 37135', phone: '615-278-9869', fax: '615-439-2865', image: '/images/nolensville/nolensville-03.webp', hours: 'Mon – Fri 7 AM – 6 PM' },
+  { id: 'nolensville', name: 'Nolensville', address: '7227 Haley Industrial Drive, Suite 1200', city: 'Nolensville, TN 37135', phone: '615-278-9869', fax: '615-439-2865', image: '/images/nolensville/nolo-front-wide.webp', hours: 'Mon – Fri 7 AM – 6 PM' },
 ];
 
 export const womensAreas = [
@@ -94,6 +94,6 @@ export const womensAreas = [
     text: 'Rebuild core strength and ease back into daily life at a pace that is right for your body.' },
   { title: 'Pelvic health', image: '/images/coolsprings/coolsprings-people-16.webp', alt: 'Two therapists reviewing a care plan together',
     text: 'Private, caring treatment for pelvic pain, bladder control and core support.' },
-  { title: 'Chronic pain', image: '/images/coolsprings/coolsprings-people-07.webp', alt: 'A therapist talking with a patient about her pain',
+  { title: 'Chronic pain', image: '/images/conditions/chronic-pain/chronic-pain-therapy.webp', alt: 'A therapist helping a patient with chronic pain',
     text: 'A calm, step-by-step plan to lower pain and help you do more of what you love.' },
 ];

@@ -33,7 +33,7 @@ export default function WomensShowcase({ areas }: { areas: Area[] }) {
             Helping women move better, feel better, and <em className="text-red">live better.</em>
           </motion.h2>
           <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15, duration: 0.8 }} className="mt-6 max-w-lg text-lg leading-relaxed text-navy/75">
-            Care through every stage of life, with a plan made just for you and one-on-one time with your therapist.
+            Care through every stage of life, with a plan made just for you and dedicated time with your therapist.
           </motion.p>
 
           <ul className="mt-10 border-b border-navy/15" role="list">

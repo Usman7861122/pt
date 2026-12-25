@@ -6,7 +6,7 @@ type T = { name: string; text: string };
 const photos = [
   { src: '/images/coolsprings/coolsprings-people-10.webp', alt: 'Therapist guiding a patient through an exercise' },
   { src: '/images/coolsprings/coolsprings-people-12.webp', alt: 'Patient and therapist working together' },
-  { src: '/images/coolsprings/coolsprings-people-13.webp', alt: 'One-on-one session at Performance Therapy Institute' },
+  { src: '/images/coolsprings/coolsprings-people-13.webp', alt: 'A therapy visit at Performance Therapy Institute' },
   { src: '/images/coolsprings/coolsprings-people-14.webp', alt: 'Therapist helping a patient with movement' },
   { src: '/images/coolsprings/coolsprings-people-19.webp', alt: 'Smiling patient during a visit' },
 ];

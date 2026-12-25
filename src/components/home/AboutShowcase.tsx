@@ -5,7 +5,7 @@ type Stat = { value: string; label: string };
 
 const pillars = [
   { title: 'Hands-on', text: 'Every visit starts with skilled manual therapy.' },
-  { title: 'One-on-one', text: 'Your therapist stays with you from start to finish.' },
+  { title: 'Hands-on', text: 'Hands-on therapy at each session.' },
   { title: 'Made for you', text: 'Care for children from age four, adults and seniors.' },
 ];
 
@@ -46,7 +46,7 @@ export default function AboutShowcase({ stats }: { stats: Stat[] }) {
             <img src="/images/brentwood/brentwood-people-12.webp" alt="Two physical therapists talking beside exercise equipment at the Brentwood clinic" width={900} height={900} loading="lazy" className="img-sq relative shadow-[0_40px_80px_-30px_rgba(20,33,61,.55)]" />
           </motion.div>
           <motion.div style={{ x: smallX, y: smallY }} className="absolute bottom-0 right-0 w-[46%]">
-            <img src="/images/brentwood/brentwood-people-14.webp" alt="A therapist and patient during a one-on-one visit" width={600} height={600} loading="lazy" className="img-sq border-[6px] border-cream shadow-[0_30px_60px_-24px_rgba(20,33,61,.6)]" />
+            <img src="/images/brentwood/brentwood-people-14.webp" alt="A therapist and patient during a visit" width={600} height={600} loading="lazy" className="img-sq border-[6px] border-cream shadow-[0_30px_60px_-24px_rgba(20,33,61,.6)]" />
           </motion.div>
           <motion.div style={{ x: badgeX, y: badgeY }} className="absolute -right-2 top-4 h-32 w-32 md:h-36 md:w-36" aria-hidden="true">
             <div className="absolute inset-0 grid place-items-center rounded-full bg-navy text-center text-white shadow-xl">

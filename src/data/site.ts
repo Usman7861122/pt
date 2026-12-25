@@ -8,7 +8,7 @@ export type NavItem = {
 export const site = {
   name: 'Performance Therapy Institute',
   tagline: 'Restore Movement. Relieve Pain. Reclaim Your Life.',
-  description: 'Hands-on physical therapy in Brentwood, Nashville and Nolensville, TN. One-on-one care from licensed therapists since 2014.',
+  description: 'Hands-on physical therapy in Brentwood, Nashville and Nolensville, TN. Care from licensed therapists since 2014.',
   phone: '615-465-6810',
   email: 'info@performnashville.com', // TODO confirm
   bookingUrl: '/#contact', // TODO: replace with online booking link (one link for every Book button)
@@ -37,7 +37,7 @@ export const site = {
     },
     {
       label: 'Therapy Services', href: '/services',
-      mega: { title: 'Therapy services', text: 'Hands-on care and proven tools, matched to your goals.', image: '/images/nolensville/nolensville-people-03.webp', cta: { label: 'See all services', href: '/services' } },
+      mega: { title: 'Therapy services', text: 'Hands-on care and proven tools, matched to your goals.', image: '/images/nolensville/nolo-gym-wide.webp', cta: { label: 'See all services', href: '/services' } },
       children: ([
         ['Shoulder Pain', 'Rotator cuff and mobility care'], ['Sports Injuries', 'Safe return to your game'],
         ['Laser Therapy', 'Soothe pain and speed healing'], ['Knee Pain', 'Walk, climb and squat with ease'],
