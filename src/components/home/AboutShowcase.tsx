@@ -5,7 +5,7 @@ type Stat = { value: string; label: string };
 
 const pillars = [
   { title: 'Hands-on', text: 'Every visit starts with skilled manual therapy.' },
-  { title: 'Hands-on', text: 'Hands-on therapy at each session.' },
+  { title: 'Your time', text: 'Dedicated time with your therapist at each visit.' },
   { title: 'Made for you', text: 'Care for children from age four, adults and seniors.' },
 ];
 
